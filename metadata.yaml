@@ -1,0 +1,18 @@
+name: "astrbot_plugin_turn_gate"
+display_name: "微光-对话轮数闸门"
+author: "Lumielle"
+short_desc: "为 bot 之间的自动对话加上成本闸门，轮数到顶自动收尾告别。"
+desc: "对配置的 UMO 会话进行对话轮数限制：每个窗口限制回复轮数（LLM 调用次数），到顶后发送一条免费收尾提示并拦截，之后同窗口内静默拦截——提示即最终告别，避免 bot 互聊时无限回环烧钱。窗口间隔可调，默认 10 小时，间隔内限制单次长聊、不影响多次短聊。"
+version: "1.0.0"
+repo: ""
+social_link: ""
+astrbot_version: ">=4.12.0"
+support_platforms:
+  - aiocqhttp
+tags:
+  - 轮数限制
+  - 成本控制
+  - bot互聊
+  - 收尾
+  - 对话闸门
+  - turn-limit

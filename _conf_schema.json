@@ -1,0 +1,32 @@
+{
+ "enabled": {
+  "type": "bool",
+  "description": "插件总开关",
+  "hint": "关闭后不拦截任何消息",
+  "default": true
+ },
+ "target_umos": {
+  "type": "list",
+  "description": "受监控的完整 UMO 列表（可填多个）。收到来自这些会话的消息才会计数/拦截，其余会话完全不受影响。",
+  "hint": "格式 {platform_name}:{message_type}:{session_id}，例如 default:FriendMessage:1602046733，可填多个",
+  "default": []
+ },
+ "window_gap_minutes": {
+  "type": "int",
+  "description": "同一 UMO 内两次消息间隔超过该分钟数，视为开启新一轮对话并重置计数",
+  "hint": "默认 600 = 10 小时",
+  "default": 600
+ },
+ "max_rounds": {
+  "type": "int",
+  "description": "每个窗口内允许的最大回复轮数（即 LLM 调用次数，成本来源）",
+  "hint": "达到上限后自动收尾告别",
+  "default": 15
+ },
+ "farewell_message": {
+  "type": "string",
+  "description": "达到上限时发送的收尾提示语（直发固定文本，不消耗 LLM，双方都能看到）",
+  "hint": "可自定义",
+  "default": "本轮聊天已经到上限啦，我要先安静一会儿啦～今天的温暖我收下啦，我们下次再见！"
+ }
+}

@@ -4,7 +4,7 @@ author: "Lumielle"
 short_desc: "为 bot 之间的自动对话加上成本闸门，轮数到顶自动收尾告别。"
 desc: "为 bot 之间的自动对话提供轮数限制，并提供缓冲轮数，让 bot 之间的对话丝滑结束，让你的 bot 不用忍受孤独，同时防止无限回环消耗 LLM 费用。"
 version: "1.0.0"
-repo: ""
+repo: "https://github.com/Lumielle-BlueOMOcean/astrbot_plugin_turn_gate"
 social_link: ""
 astrbot_version: ">=4.12.0"
 support_platforms:
